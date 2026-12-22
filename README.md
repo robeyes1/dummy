@@ -1,3 +1,3 @@
-# dummy is not a good name perhaps.
+# dummy is repo for GitHub calibration practice.
 
-Something like smarty would be better, idk,how about really smart?
+Probably no more future updates. 
